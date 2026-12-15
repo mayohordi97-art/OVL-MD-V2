@@ -224,14 +224,14 @@ jobs:
   <summary>🔐 Exemple de fichier .env</summary>
 
 ```env
-PREFIXE=.
-NOM_OWNER=Ainz
-NUMERO_OWNER=226xxxxxxxx
+PREFIXE=
+NOM_OWNER=𝐃𝐄𝐀𝐓𝐇᭄𝐒𝐇𝐈𝐊𝐀.
+NUMERO_OWNER=242061032249
 MODE=public
 SESSION_ID=
-STICKER_PACK_NAME=ᴏᴠʟ-ᴍᴅ-ᴠ𝟸
-STICKER_AUTHOR_NAME=ᴀɪɴᴢ🔅✨
-NOM_BOT=🤖 OVL-MD BOT V2
+STICKER_PACK_NAME=𝐃𝐄𝐀𝐓𝐇᭄𝐒𝐇𝐈𝐊𝐀.
+STICKER_AUTHOR_NAME=𝐃𝐄𝐀𝐓𝐇᭄𝐒𝐇𝐈𝐊𝐀.
+NOM_BOT=🤖 𝐃𝐄𝐀𝐓𝐇᭄𝐒𝐇𝐈𝐊𝐀.
 ```
 
 </details>
